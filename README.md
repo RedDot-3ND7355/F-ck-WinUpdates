@@ -45,10 +45,9 @@ Feel free to donate! Any amount helps <3
 
 **v1.0 (Initial Release)**
 - Simple toggle for `ExcludeWUDriversInQualityUpdate`
-- Registry read/write with UI sync
+- Registry read/write
 - Reboot button
 - Info dialog
-- Rebellious middle-finger icon
 
 ---
 
