@@ -35,7 +35,8 @@ A lightweight WinForms app to toggle the `ExcludeWUDriversInQualityUpdate` regis
 This is especially useful for users without access to Group Policy Editor (gpedit.msc).
 
 ## Screenshots / Icon
-![F*ck Windows Update](fuck_windows_update.ico)
+<img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/ad0e5394-b3ea-4ae1-898c-35c49b27d8a3" />
+
 
 ## Donations
 Feel free to donate! Any amount helps <3  
