@@ -42,6 +42,8 @@ This is especially useful for users without access to Group Policy Editor (gpedi
 ## Screenshots / Icon
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/ad0e5394-b3ea-4ae1-898c-35c49b27d8a3" />
 
+## Wiki Section
+[How it works and About](https://github.com/RedDot-3ND7355/F-ck-WinUpdates/wiki/How-it-works-&-About)
 
 ## Donations
 Feel free to donate! Any amount helps <3  
